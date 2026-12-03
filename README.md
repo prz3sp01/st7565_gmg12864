@@ -44,8 +44,7 @@ Designed for embedded firmware developers and diagnostic tools on resource-const
 
 2. Configure pins/DMA macros before including the header and drive updates non-blockingly using `SysTick->CNT`:
 
-C
-```
+```C
 #include <stdint.h>
 #include "ch32fun.h"
 
