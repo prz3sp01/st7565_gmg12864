@@ -4,7 +4,7 @@
 
 ### A lightweight, zero-heap, single-header C99 library for driving the GMG12864-06D (`128×64 px`, ST7565 / UC1701) graphic LCD on CH32V microcontrollers (`ch32fun`) with 4-wire SPI, optional DMA transfers, RAM framebuffer primitives, diagnostic widgets, and custom `5×7` UI glyphs
 
-[![ST7565 (GMG12864) GLCD Library Demo – Graphics & Features Showcase](https://youtube.com)](https://www.youtube.com/watch?v=49fQsk2xiWU)
+[![ST7565 (GMG12864) GLCD Library Demo – Graphics & Features Showcase - VIDEO](https://youtube.com)](https://www.youtube.com/watch?v=49fQsk2xiWU)
 
 Designed for embedded firmware developers and diagnostic tools on resource-constrained microcontrollers where predictable RAM usage, zero dynamic allocation (`malloc`/`free`), and flicker-free framebuffer updates matter.
 
