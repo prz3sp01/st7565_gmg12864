@@ -1,5 +1,7 @@
 # st7565_gmg12864.h
 
+<img width="4080" height="3060" alt="20261203_092253" src="https://github.com/user-attachments/assets/779b057a-2a93-4942-a4fa-0eb785c5ca2e" />
+
 ### A lightweight, zero-heap, single-header C99 library for driving the GMG12864-06D (`128×64 px`, ST7565 / UC1701) graphic LCD on CH32V microcontrollers (`ch32fun`) with 4-wire SPI, optional DMA transfers, RAM framebuffer primitives, diagnostic widgets, and custom `5×7` UI glyphs
 
 
